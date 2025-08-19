@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-bg text-textPrimary font-sans;
+  }
+}
+
+@layer components {
+  .display {
+    @apply font-sans text-5xl font-bold text-textPrimary;
+  }
+  
+  .headline {
+    @apply font-sans text-2xl font-semibold text-textPrimary;
+  }
+  
+  .body {
+    @apply font-sans text-base leading-7 text-textSecondary;
+  }
+  
+  .caption {
+    @apply font-sans text-sm font-medium text-textSecondary;
+  }
+  
+  .container {
+    @apply max-w-6xl px-6 mx-auto;
+  }
+}
